@@ -1,0 +1,6 @@
+casual
+html5
+platformer
+browser-game
+html5-canvas
+javascript
