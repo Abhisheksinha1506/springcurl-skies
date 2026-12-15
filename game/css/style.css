@@ -1,2 +1,2 @@
-body{margin:0;background:#87ceeb;display:flex;justify-content:center;align-items:center;min-height:100vh}
-canvas{border:3px solid #5d4037;border-radius:8px;max-width:98vw}
+html,body{margin:0;height:100%;background:#3aa4f0;overflow:hidden}
+canvas{display:block;width:100vw;height:100vh}
