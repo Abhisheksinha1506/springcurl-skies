@@ -8,6 +8,9 @@ A curly-haired kid leaps across floating islands, collecting stars on the way to
 
 **Play it:** https://springcurl-skies.vercel.app
 
+
+![springcurl-skies Architecture](docs/architecture.svg)
+
 ## Features
 - **Side-scrolling platformer** — run, jump with coyote time, land on
   floating platforms across three themed worlds.
