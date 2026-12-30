@@ -8,29 +8,7 @@ A curly-haired kid leaps across floating islands, collecting stars on the way to
 
 **Play it:** https://springcurl-skies.vercel.app
 
-![springcurl-skies Architecture](docs/architecture.svg)
-
-<details>
-<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
-
-```mermaid
-flowchart TB
-    subgraph Entry["1. Entry & Interface (JavaScript/HTML)"]
-        UI["render.js, fx.js"]
-    end
-    subgraph Core["2. Audited Code Modules"]
-        Logic["curl, cloud, tree, skyArt"]
-    end
-    subgraph Data["3. State, Assets & Integrations"]
-        Store["Local Runtime"]
-        Audit["[AUDIT] No CI/CD workflow (.github/workflows)"]
-    end
-    UI -->|"Invokes / Events"| Logic
-    Logic -->|"Reads / Writes"| Store
-    Logic -.->|"Audit Finding"| Audit
-```
-
-</details>
+![Screenshot of Springcurl Skies](docs/screenshot.jpg)
 
 ## Features
 - **Side-scrolling platformer** — run, jump with coyote time, land on
